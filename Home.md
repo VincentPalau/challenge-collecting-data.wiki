@@ -48,8 +48,8 @@ write all the object properties on a csv file
 
 # first tries
 
-try on a single href
-try on all the hrefs of a page
+try on a single href  
+try on all the hrefs of a page  
 try on all the pages
 
 
