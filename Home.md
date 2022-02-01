@@ -75,10 +75,11 @@ adding to csv file
 
 be sure we have data from all over the country
 
+# work for Tuesday 1st February
 
-# add the threading with locks in the script => Quentin Saina Vincent
-# build a function to create the csv file => Kivanc
+add the threading with locks in the script => Quentin Saina Vincent
+build a function to create the csv file => Kivanc
 
-# improve the keyword list (with the few missing attributes)
-# update the readme file
-# comment and document the code (docstring)
+improve the keyword list (with the few missing attributes)
+update the readme file
+comment and document the code (docstring)
